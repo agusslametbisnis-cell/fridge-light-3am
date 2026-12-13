@@ -1,17 +1,19 @@
 #!/usr/bin/env python3
 """Your Fridge Light Saw Everything at 3 A.M. — make.fun one-liner entry.
 
-Writes one line (147 characters, gate is 1-160) to /output/entry.txt,
+Writes one line (153 characters, gate is 1-160) to /output/entry.txt,
 spoken by the fridge light: concrete leftover, mumbled excuse, who gets
-blamed at breakfast, and a turn in the final clause.
+blamed at breakfast, and a turn in the final clause. Revised from the
+meatloaf/foil version: the "tidying the cut" excuse now pays off as a
+tunnel through the cake, which is funnier and more visual.
 """
 
 import os
 
 ENTRY = (
-    "I lit Dad's cold meatloaf at 3 a.m., no plate: "
-    "'just checking it's still good.' By breakfast the dog did it. "
-    "Dogs don't rewrap foil—you did, badly."
+    "I lit you at 3 a.m., fork in half of Mum's birthday cake: "
+    "'just tidying the cut.' At breakfast blame Grandpa. "
+    "He tidies nothing. That cut's a tunnel now."
 )
 
 
